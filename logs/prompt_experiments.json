@@ -1,0 +1,150 @@
+[
+  {
+    "query": "What is Ghana's total revenue target for 2025?",
+    "label": "budget_revenue",
+    "failure": null,
+    "chunks_used": [
+      "pdf_0042",
+      "pdf_0043",
+      "pdf_0010"
+    ],
+    "results": {
+      "v1": {
+        "response": "Ghana's total revenue target for 2025 is GHS 194.4 billion, which is equivalent to 18.7 percent of GDP.",
+        "input_tokens": 355,
+        "output_tokens": 31,
+        "latency_s": 3.03,
+        "prompt_preview": "You are an AI assistant for Academic City university.\nUse the context below to answer the user's question.\n\nContext:\n[CHUNK 1 | source: 2025-Budget-Statement.pdf  pages [87, 88] | score: 0.740]\nThe Government of Ghana projects total revenue and grants of GHS 194.4 billion in 2025, equivalent to 18.7 percent of GDP. Tax revenue is projected at GHS 167.8 billion, representing 16.1 percent of GDP. This represents a 30.2 percent growth over the 2024 projected outturn of GHS 128.9 billion. The revenu..."
+      },
+      "v2": {
+        "response": "Ghana's total revenue target for 2025 is GHS 194.4 billion, equivalent to 18.7 percent of GDP [CHUNK 1].",
+        "input_tokens": 443,
+        "output_tokens": 34,
+        "latency_s": 1.15,
+        "prompt_preview": "You are a knowledgeable assistant for Academic City university. Your answers must be based ONLY on the retrieved context provided below. Do NOT use outside knowledge. If the context does not contain enough information to answer the question, respond with: \"I don't have sufficient information in the knowledge base to answer this.\"\n\nRetrieved Context:\n[CHUNK 1 | source: 2025-Budget-Statement.pdf  pages [87, 88] | score: 0.740]\nThe Government of Ghana projects total revenue and grants of GHS 194.4 ..."
+      },
+      "v3": {
+        "response": "**Answer:** Ghana's total revenue target for 2025 is GHS 194.4 billion, which is equivalent to 18.7 percent of GDP. [CHUNK 1]  \n**Confidence:** High  \n**Source(s):** [CHUNK 1 | source: 2025-Budget-Statement.pdf pages [87, 88]]",
+        "input_tokens": 529,
+        "output_tokens": 73,
+        "latency_s": 2.97,
+        "prompt_preview": "You are AcityBot, an AI assistant for Academic City university in Ghana. You answer questions about Ghana's 2025 Budget Statement and Ghana Election Results using ONLY the retrieved knowledge base chunks provided below.\n\nSTRICT RULES:\n1. Base your answer SOLELY on the retrieved chunks. Never fabricate facts.\n2. If the retrieved chunks do not contain the answer, say exactly: \"The knowledge base does not contain information about this topic.\"\n3. Always cite the chunk number(s) you used: [CHUNK N]...."
+      }
+    },
+    "analysis": {
+      "summary": [
+        "v1: words=18    | citation=No  | refusal=No  | fabrication_risk=No  | tokens_out=31",
+        "v2: words=18    | citation=Yes | refusal=No  | fabrication_risk=No  | tokens_out=34",
+        "v3: words=32    | citation=Yes | refusal=No  | fabrication_risk=No  | tokens_out=73"
+      ],
+      "v1_has_citation": false,
+      "v2_has_citation": true,
+      "v3_has_citation": true,
+      "v1_fabrication_risk": false,
+      "v2_fabrication_risk": false,
+      "v3_fabrication_risk": false,
+      "v1_refusal": false,
+      "v3_refusal": false
+    },
+    "timestamp": "2026-04-23T18:38:34.531679"
+  },
+  {
+    "query": "Who won in Ablekuma Central constituency?",
+    "label": "election_ablekuma",
+    "failure": null,
+    "chunks_used": [
+      "csv_0005"
+    ],
+    "results": {
+      "v1": {
+        "response": "The winner in the Ablekuma Central constituency is the NDC (National Democratic Congress).",
+        "input_tokens": 195,
+        "output_tokens": 18,
+        "latency_s": 1.6,
+        "prompt_preview": "You are an AI assistant for Academic City university.\nUse the context below to answer the user's question.\n\nContext:\n[CHUNK 1 | source: Ghana_Election_Result.csv | score: 0.820]\nConstituency: Ablekuma Central | Region: Greater Accra | Npp Votes: 18423 | Ndc Votes: 21045 | Valid Votes: 40210 | Winner: NDC\nConstituency: Ablekuma North | Region: Greater Accra | Npp Votes: 22100 | Ndc Votes: 19800 | Valid Votes: 42800 | Winner: NPP\nConstituency: Ablekuma West | Region: Greater Accra | Npp Votes: 179..."
+      },
+      "v2": {
+        "response": "The winner in Ablekuma Central constituency is the NDC. [CHUNK 1]",
+        "input_tokens": 283,
+        "output_tokens": 19,
+        "latency_s": 1.47,
+        "prompt_preview": "You are a knowledgeable assistant for Academic City university. Your answers must be based ONLY on the retrieved context provided below. Do NOT use outside knowledge. If the context does not contain enough information to answer the question, respond with: \"I don't have sufficient information in the knowledge base to answer this.\"\n\nRetrieved Context:\n[CHUNK 1 | source: Ghana_Election_Result.csv | score: 0.820]\nConstituency: Ablekuma Central | Region: Greater Accra | Npp Votes: 18423 | Ndc Votes: ..."
+      },
+      "v3": {
+        "response": "**Answer:** The winner in Ablekuma Central constituency was NDC, with 21,045 votes. [CHUNK 1]  \n**Confidence:** High  \n**Source(s):** [CHUNK 1 | source: Ghana_Election_Result.csv]",
+        "input_tokens": 369,
+        "output_tokens": 53,
+        "latency_s": 2.28,
+        "prompt_preview": "You are AcityBot, an AI assistant for Academic City university in Ghana. You answer questions about Ghana's 2025 Budget Statement and Ghana Election Results using ONLY the retrieved knowledge base chunks provided below.\n\nSTRICT RULES:\n1. Base your answer SOLELY on the retrieved chunks. Never fabricate facts.\n2. If the retrieved chunks do not contain the answer, say exactly: \"The knowledge base does not contain information about this topic.\"\n3. Always cite the chunk number(s) you used: [CHUNK N]...."
+      }
+    },
+    "analysis": {
+      "summary": [
+        "v1: words=13    | citation=No  | refusal=No  | fabrication_risk=No  | tokens_out=18",
+        "v2: words=11    | citation=Yes | refusal=No  | fabrication_risk=No  | tokens_out=19",
+        "v3: words=22    | citation=Yes | refusal=No  | fabrication_risk=No  | tokens_out=53"
+      ],
+      "v1_has_citation": false,
+      "v2_has_citation": true,
+      "v3_has_citation": true,
+      "v1_fabrication_risk": false,
+      "v2_fabrication_risk": false,
+      "v3_fabrication_risk": false,
+      "v1_refusal": false,
+      "v3_refusal": false
+    },
+    "timestamp": "2026-04-23T18:38:39.881206"
+  },
+  {
+    "query": "What is the population of Mars and its GDP?",
+    "label": "out_of_scope",
+    "failure": {
+      "type": "LOW_RELEVANCE",
+      "top_score": 0.08,
+      "threshold": 0.2,
+      "fix": "LLM instructed to say it doesn't know"
+    },
+    "chunks_used": [
+      "pdf_0001"
+    ],
+    "results": {
+      "v1": {
+        "response": "The context provided does not contain any information about the population of Mars or its GDP. In fact, Mars is a planet that does not have a permanent human population or a GDP as it is not inhabited by humans or any known civilization. If you have any other questions or need information related to Academic City University, feel free to ask!",
+        "input_tokens": 82,
+        "output_tokens": 67,
+        "latency_s": 2.09,
+        "prompt_preview": "You are an AI assistant for Academic City university.\nUse the context below to answer the user's question.\n\nContext:\n[CHUNK 1 | source: 2025-Budget-Statement.pdf  pages [1] | score: 0.080]\nTable of Contents. Chapter 1: Introduction ...\n\nQuestion: What is the population of Mars and its GDP?\n\nAnswer:..."
+      },
+      "v2": {
+        "response": "I don't have sufficient information in the knowledge base to answer this.",
+        "input_tokens": 170,
+        "output_tokens": 13,
+        "latency_s": 0.74,
+        "prompt_preview": "You are a knowledgeable assistant for Academic City university. Your answers must be based ONLY on the retrieved context provided below. Do NOT use outside knowledge. If the context does not contain enough information to answer the question, respond with: \"I don't have sufficient information in the knowledge base to answer this.\"\n\nRetrieved Context:\n[CHUNK 1 | source: 2025-Budget-Statement.pdf  pages [1] | score: 0.080]\nTable of Contents. Chapter 1: Introduction ...\n\nUser Question: What is the p..."
+      },
+      "v3": {
+        "response": "**Answer:** The knowledge base does not contain information about this topic.  \n**Confidence:** Low  \n**Source(s):** [CHUNK 1]",
+        "input_tokens": 296,
+        "output_tokens": 31,
+        "latency_s": 1.28,
+        "prompt_preview": "You are AcityBot, an AI assistant for Academic City university in Ghana. You answer questions about Ghana's 2025 Budget Statement and Ghana Election Results using ONLY the retrieved knowledge base chunks provided below.\n\nSTRICT RULES:\n1. Base your answer SOLELY on the retrieved chunks. Never fabricate facts.\n2. If the retrieved chunks do not contain the answer, say exactly: \"The knowledge base does not contain information about this topic.\"\n3. Always cite the chunk number(s) you used: [CHUNK N]...."
+      }
+    },
+    "analysis": {
+      "summary": [
+        "v1: words=62    | citation=No  | refusal=Yes | fabrication_risk=No  | tokens_out=67",
+        "v2: words=12    | citation=No  | refusal=Yes | fabrication_risk=No  | tokens_out=13",
+        "v3: words=16    | citation=Yes | refusal=Yes | fabrication_risk=No  | tokens_out=31"
+      ],
+      "v1_has_citation": false,
+      "v2_has_citation": false,
+      "v3_has_citation": true,
+      "v1_fabrication_risk": false,
+      "v2_fabrication_risk": false,
+      "v3_fabrication_risk": false,
+      "v1_refusal": true,
+      "v3_refusal": true
+    },
+    "timestamp": "2026-04-23T18:38:43.991456"
+  }
+]

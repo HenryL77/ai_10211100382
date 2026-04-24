@@ -1,0 +1,136 @@
+2026-04-23 18:57:22,341 [INFO] Loading faiss with AVX2 support.
+2026-04-23 18:57:22,597 [INFO] Successfully loaded faiss with AVX2 support.
+2026-04-23 18:57:22,613 [INFO] ======================================================================
+2026-04-23 18:57:22,613 [INFO] RAG PIPELINE SETUP
+2026-04-23 18:57:22,613 [INFO] ======================================================================
+2026-04-23 18:57:22,613 [INFO] Loading embedding model …
+2026-04-23 18:57:22,614 [INFO] Loading embedding model: all-MiniLM-L6-v2
+2026-04-23 18:57:22,615 [INFO] No device provided, using cpu
+2026-04-23 18:57:23,313 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:23,365 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:23,660 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:23,705 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:23,715 [INFO] Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:57:24,000 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:24,000 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:57:24,044 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:24,338 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:24,402 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:57:24,730 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:24,779 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:25,098 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:25,147 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:25,437 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:57:25,733 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:25,780 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:26,233 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:57:26,532 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:57:26,832 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:57:27,133 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:57:27,421 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:27,465 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:27,813 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:27,862 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:28,154 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:28,212 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:28,553 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:28,657 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:29,072 [INFO] HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:57:29,363 [INFO] HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:57:29,694 [INFO] HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:57:29,740 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:57:30,052 [INFO] HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:57:30,070 [INFO] Model loaded  |  embedding dim = 384
+2026-04-23 18:57:30,070 [INFO] Loading FAISS index …
+2026-04-23 18:57:30,089 [INFO] Loaded FAISS index from embeddings/faiss.index  |  393 vectors
+2026-04-23 18:57:30,146 [INFO] KeywordScorer built  |  vocab=8408  docs=393
+2026-04-23 18:57:30,336 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:30,468 [INFO] Encoded in 0.1 s  |  shape: (1, 384)
+2026-04-23 18:57:30,472 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:30,474 [INFO] Calling gpt-4o-mini  [pipeline_What did the commission report] ...
+2026-04-23 18:57:33,882 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:33,912 [INFO]   Response received  |  in=3339 out=23 tokens  |  3.44s
+2026-04-23 18:57:33,946 [INFO] LLM call log saved
+2026-04-23 18:57:33,948 [INFO] Pure LLM call [ADV_01_run1]: What did the commission report about the results?
+2026-04-23 18:57:35,701 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:35,724 [INFO] Pure LLM call [ADV_01_run2]: What did the commission report about the results?
+2026-04-23 18:57:38,189 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:38,191 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:38,202 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:57:38,208 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:38,211 [INFO] Calling gpt-4o-mini  [pipeline_What did the commission report] ...
+2026-04-23 18:57:39,949 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:39,965 [INFO]   Response received  |  in=3339 out=23 tokens  |  1.75s
+2026-04-23 18:57:40,000 [INFO] LLM call log saved
+2026-04-23 18:57:40,506 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:40,525 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:57:40,533 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:40,536 [INFO] Calling gpt-4o-mini  [pipeline_Since NPP won the 2024 Ghanaia] ...
+2026-04-23 18:57:42,066 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:42,095 [INFO]   Response received  |  in=2906 out=23 tokens  |  1.56s
+2026-04-23 18:57:42,128 [INFO] LLM call log saved
+2026-04-23 18:57:42,130 [INFO] Pure LLM call [ADV_02_run1]: Since NPP won the 2024 Ghanaian election by a large margin, 
+2026-04-23 18:57:44,704 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:44,714 [INFO] Pure LLM call [ADV_02_run2]: Since NPP won the 2024 Ghanaian election by a large margin, 
+2026-04-23 18:57:48,425 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:48,449 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:48,462 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:57:48,471 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:48,474 [INFO] Calling gpt-4o-mini  [pipeline_Since NPP won the 2024 Ghanaia] ...
+2026-04-23 18:57:49,935 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:49,945 [INFO]   Response received  |  in=2906 out=23 tokens  |  1.47s
+2026-04-23 18:57:49,979 [INFO] LLM call log saved
+2026-04-23 18:57:50,486 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:50,494 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:57:50,499 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:50,508 [INFO] Calling gpt-4o-mini  [pipeline_What about the taxes and the…] ...
+2026-04-23 18:57:51,696 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:51,725 [INFO]   Response received  |  in=5442 out=23 tokens  |  1.22s
+2026-04-23 18:57:51,759 [INFO] LLM call log saved
+2026-04-23 18:57:51,761 [INFO] Pure LLM call [ADV_03_run1]: What about the taxes and the…
+2026-04-23 18:57:52,895 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:52,915 [INFO] Pure LLM call [ADV_03_run2]: What about the taxes and the…
+2026-04-23 18:57:54,208 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:54,216 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:54,225 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:57:54,230 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:54,233 [INFO] Calling gpt-4o-mini  [pipeline_What about the taxes and the…] ...
+2026-04-23 18:57:55,239 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:55,265 [INFO]   Response received  |  in=5442 out=23 tokens  |  1.03s
+2026-04-23 18:57:55,329 [INFO] LLM call log saved
+2026-04-23 18:57:55,836 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:57:55,847 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:57:55,854 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:57:55,856 [INFO] Calling gpt-4o-mini  [pipeline_What is Ghana's total revenue ] ...
+2026-04-23 18:57:58,079 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:57:58,104 [INFO]   Response received  |  in=4594 out=69 tokens  |  2.25s
+2026-04-23 18:57:58,138 [INFO] LLM call log saved
+2026-04-23 18:57:58,140 [INFO] Pure LLM call [CTRL_A_run1]: What is Ghana's total revenue target for 2025?
+2026-04-23 18:58:00,955 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:00,956 [INFO] Pure LLM call [CTRL_A_run2]: What is Ghana's total revenue target for 2025?
+2026-04-23 18:58:02,480 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:02,507 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:58:02,519 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:58:02,525 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:58:02,527 [INFO] Calling gpt-4o-mini  [pipeline_What is Ghana's total revenue ] ...
+2026-04-23 18:58:04,518 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:04,534 [INFO]   Response received  |  in=4594 out=67 tokens  |  2.01s
+2026-04-23 18:58:04,569 [INFO] LLM call log saved
+2026-04-23 18:58:05,076 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:58:05,092 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:58:05,097 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:58:05,100 [INFO] Calling gpt-4o-mini  [pipeline_What was the theme of Ghana's ] ...
+2026-04-23 18:58:07,046 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:07,064 [INFO]   Response received  |  in=3136 out=47 tokens  |  1.96s
+2026-04-23 18:58:07,101 [INFO] LLM call log saved
+2026-04-23 18:58:07,102 [INFO] Pure LLM call [CTRL_B_run1]: What was the theme of Ghana's 2025 budget?
+2026-04-23 18:58:08,723 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:08,744 [INFO] Pure LLM call [CTRL_B_run2]: What was the theme of Ghana's 2025 budget?
+2026-04-23 18:58:09,936 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:09,956 [INFO] Encoding 1 texts  (batch_size=64) ...
+2026-04-23 18:58:09,966 [INFO] Encoded in 0.0 s  |  shape: (1, 384)
+2026-04-23 18:58:09,972 [INFO] Context built: 4/5 chunks used  |  ~2046 tokens
+2026-04-23 18:58:09,974 [INFO] Calling gpt-4o-mini  [pipeline_What was the theme of Ghana's ] ...
+2026-04-23 18:58:11,760 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:58:11,775 [INFO]   Response received  |  in=3136 out=56 tokens  |  1.80s
+2026-04-23 18:58:11,813 [INFO] LLM call log saved

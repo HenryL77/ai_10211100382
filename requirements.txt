@@ -1,0 +1,26 @@
+# ============================================================
+# RAG System for Academic City — Requirements
+# Author: HENRY-LLOYD ANKORA | Index: 10211100382
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Data Engineering (Part A) ────────────────────────────────
+pandas>=2.0.0
+pdfplumber>=0.10.0
+
+# ── Embeddings & Vector Store (Part B) ───────────────────────
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+
+# ── LLM API (Parts C / D / E / G) ───────────────────────────
+# Get key at: platform.openai.com → API Keys → Create key
+# New accounts get $5 free credit
+openai>=1.0.0
+
+# ── UI (Final Deliverable) ───────────────────────────────────
+streamlit>=1.35.0
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv>=1.0.0
+tqdm>=4.66.0

@@ -1,0 +1,38 @@
+{
+  "Small  (256 tok / 32 ov)": {
+    "num_chunks": 711,
+    "avg_tokens": 255.7,
+    "std_tokens": 6.9,
+    "overlap_ratio": 0.125,
+    "coverage": 1.143
+  },
+  "Medium (512 tok / 64 ov)": {
+    "num_chunks": 356,
+    "avg_tokens": 510.8,
+    "std_tokens": 23.3,
+    "overlap_ratio": 0.125,
+    "coverage": 1.143
+  },
+  "Large  (1024 tok / 128 ov)": {
+    "num_chunks": 178,
+    "avg_tokens": 1021.2,
+    "std_tokens": 37.7,
+    "overlap_ratio": 0.125,
+    "coverage": 1.142
+  },
+  "CSV 10 rows / 2 ov": {
+    "num_chunks": 77,
+    "avg_tokens": 305.4,
+    "overlap_ratio": 0.2
+  },
+  "CSV 20 rows / 3 ov": {
+    "num_chunks": 37,
+    "avg_tokens": 599.1,
+    "overlap_ratio": 0.15
+  },
+  "CSV 40 rows / 5 ov": {
+    "num_chunks": 18,
+    "avg_tokens": 1193.9,
+    "overlap_ratio": 0.125
+  }
+}

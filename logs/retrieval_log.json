@@ -1,0 +1,562 @@
+[
+  {
+    "query": "What did the commission report about the results?",
+    "expanded_query": "What did the commission report about the results?",
+    "top_k": 5,
+    "source_filter": null,
+    "num_results": 5,
+    "elapsed_s": 0.134,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0113",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 1.0,
+        "fused_score": 0.3,
+        "text_preview": "170 Insolvency Practitioners. The Office will complete Phase I of the new office, establish and oper"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0072",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 0.9638,
+        "fused_score": 0.2891,
+        "text_preview": "following among others: i. The Conference of Speakers and Heads of African Parliaments (CoSAP); ii. "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0171",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4055,
+        "keyword_score": 0.0,
+        "fused_score": 0.2838,
+        "text_preview": "Audit Agency 10,130,400 17,316,000 27,446,400 9 Ministry of Local Government, Chieftaincy and Religi"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0109",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 0.9186,
+        "fused_score": 0.2756,
+        "text_preview": "empowerment of the youth in the country. 700. The Youth Employment Agency (YEA) engaged 167,500 yout"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0088",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 0.8992,
+        "fused_score": 0.2698,
+        "text_preview": "Products Policy, advocate for the passage of the Consumer Protection Competition and Business Regula"
+      }
+    ]
+  },
+  {
+    "query": "What did the commission report about the results?",
+    "expanded_query": "What did the commission report about the results?",
+    "top_k": 5,
+    "source_filter": null,
+    "num_results": 5,
+    "elapsed_s": 0.015,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0113",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 1.0,
+        "fused_score": 0.3,
+        "text_preview": "170 Insolvency Practitioners. The Office will complete Phase I of the new office, establish and oper"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0072",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 0.9638,
+        "fused_score": 0.2891,
+        "text_preview": "following among others: i. The Conference of Speakers and Heads of African Parliaments (CoSAP); ii. "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0171",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4055,
+        "keyword_score": 0.0,
+        "fused_score": 0.2838,
+        "text_preview": "Audit Agency 10,130,400 17,316,000 27,446,400 9 Ministry of Local Government, Chieftaincy and Religi"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0109",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 0.9186,
+        "fused_score": 0.2756,
+        "text_preview": "empowerment of the youth in the country. 700. The Youth Employment Agency (YEA) engaged 167,500 yout"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0088",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 0.8992,
+        "fused_score": 0.2698,
+        "text_preview": "Products Policy, advocate for the passage of the Consumer Protection Competition and Business Regula"
+      }
+    ]
+  },
+  {
+    "query": "Since NPP won the 2024 Ghanaian election by a large margin, how will their economic policies differ from the 2025 budget?",
+    "expanded_query": "Since NPP won the 2024 Ghanaian election by a large margin, how will their economic policies differ from the 2025 budget? new patriotic party",
+    "top_k": 5,
+    "source_filter": null,
+    "num_results": 5,
+    "elapsed_s": 0.026,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0008",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6759,
+        "keyword_score": 0.0,
+        "fused_score": 0.4731,
+        "text_preview": "parliamentary approval for all multi-year commitments as required by law. 37. We will comply with pr"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0224",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6737,
+        "keyword_score": 0.0,
+        "fused_score": 0.4716,
+        "text_preview": ",8 2 7 .5 3 ,2 9 1 .6 8 6 0 .2 - 2 1 3 ,2 1 5 .3 - - 1 1 2 ,6 4 6 .1 2 8 9 .0 6 8 5 .9 1 1 ,4 1 3 .2"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0012",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.636,
+        "keyword_score": 0.0,
+        "fused_score": 0.4452,
+        "text_preview": "5 Nominal Exchange Rate 10% -19.20% (Not achieved) 6 Public Debt /GDP 70% 61.8% (Achieved) Source: B"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0352",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6347,
+        "keyword_score": 0.0,
+        "fused_score": 0.4443,
+        "text_preview": "Ghana We Want 2025 Budget Appendix 10C: List of Projects to be Funded from Non-Concessional Sources "
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0257",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6327,
+        "keyword_score": 0.0,
+        "fused_score": 0.4429,
+        "text_preview": "5 .9 0 8 ,7 0 7 .5 0 1 4 2 ,8 2 2 .5 0 9 0 ,5 3 5 .5 1 5 2 ,2 8 6 .9 9 - 1 6 ,9 2 8 .5 8 6 ,3 7 5 .4"
+      }
+    ]
+  },
+  {
+    "query": "Since NPP won the 2024 Ghanaian election by a large margin, how will their economic policies differ from the 2025 budget?",
+    "expanded_query": "Since NPP won the 2024 Ghanaian election by a large margin, how will their economic policies differ from the 2025 budget? new patriotic party",
+    "top_k": 5,
+    "source_filter": null,
+    "num_results": 5,
+    "elapsed_s": 0.021,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0008",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6759,
+        "keyword_score": 0.0,
+        "fused_score": 0.4731,
+        "text_preview": "parliamentary approval for all multi-year commitments as required by law. 37. We will comply with pr"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0224",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6737,
+        "keyword_score": 0.0,
+        "fused_score": 0.4716,
+        "text_preview": ",8 2 7 .5 3 ,2 9 1 .6 8 6 0 .2 - 2 1 3 ,2 1 5 .3 - - 1 1 2 ,6 4 6 .1 2 8 9 .0 6 8 5 .9 1 1 ,4 1 3 .2"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0012",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.636,
+        "keyword_score": 0.0,
+        "fused_score": 0.4452,
+        "text_preview": "5 Nominal Exchange Rate 10% -19.20% (Not achieved) 6 Public Debt /GDP 70% 61.8% (Achieved) Source: B"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0352",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6347,
+        "keyword_score": 0.0,
+        "fused_score": 0.4443,
+        "text_preview": "Ghana We Want 2025 Budget Appendix 10C: List of Projects to be Funded from Non-Concessional Sources "
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0257",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6327,
+        "keyword_score": 0.0,
+        "fused_score": 0.4429,
+        "text_preview": "5 .9 0 8 ,7 0 7 .5 0 1 4 2 ,8 2 2 .5 0 9 0 ,5 3 5 .5 1 5 2 ,2 8 6 .9 9 - 1 6 ,9 2 8 .5 8 6 ,3 7 5 .4"
+      }
+    ]
+  },
+  {
+    "query": "What about the taxes and the…",
+    "expanded_query": "What about the taxes and the…",
+    "top_k": 5,
+    "source_filter": "pdf",
+    "num_results": 5,
+    "elapsed_s": 0.011,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0050",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4471,
+        "keyword_score": 0.0,
+        "fused_score": 0.313,
+        "text_preview": "State Institutions to curtail smuggling. 259. Mr. Speaker, Government will in addition reduce the co"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0137",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4372,
+        "keyword_score": 0.0,
+        "fused_score": 0.306,
+        "text_preview": "(% of GDP) 7.0 7.5 7.6 7.6 Non-oil Taxes on Income and Property (% of non-oil GDP) 6.6 7.0 7.1 7.1 T"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0129",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4319,
+        "keyword_score": 0.0,
+        "fused_score": 0.3023,
+        "text_preview": "and Sanitation Levy 448,269,365 566,308,334 551,415,997 DOMESTIC REVENUE 173,299,282,558 173,986,906"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0113",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 1.0,
+        "fused_score": 0.3,
+        "text_preview": "170 Insolvency Practitioners. The Office will complete Phase I of the new office, establish and oper"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0077",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4139,
+        "keyword_score": 0.0,
+        "fused_score": 0.2897,
+        "text_preview": "new office building which heralds not just a permanent home, but a transformative step, emphasizing "
+      }
+    ]
+  },
+  {
+    "query": "What about the taxes and the…",
+    "expanded_query": "What about the taxes and the…",
+    "top_k": 5,
+    "source_filter": "pdf",
+    "num_results": 5,
+    "elapsed_s": 0.012,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0050",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4471,
+        "keyword_score": 0.0,
+        "fused_score": 0.313,
+        "text_preview": "State Institutions to curtail smuggling. 259. Mr. Speaker, Government will in addition reduce the co"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0137",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4372,
+        "keyword_score": 0.0,
+        "fused_score": 0.306,
+        "text_preview": "(% of GDP) 7.0 7.5 7.6 7.6 Non-oil Taxes on Income and Property (% of non-oil GDP) 6.6 7.0 7.1 7.1 T"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0129",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4319,
+        "keyword_score": 0.0,
+        "fused_score": 0.3023,
+        "text_preview": "and Sanitation Levy 448,269,365 566,308,334 551,415,997 DOMESTIC REVENUE 173,299,282,558 173,986,906"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0113",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.0,
+        "keyword_score": 1.0,
+        "fused_score": 0.3,
+        "text_preview": "170 Insolvency Practitioners. The Office will complete Phase I of the new office, establish and oper"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0077",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.4139,
+        "keyword_score": 0.0,
+        "fused_score": 0.2897,
+        "text_preview": "new office building which heralds not just a permanent home, but a transformative step, emphasizing "
+      }
+    ]
+  },
+  {
+    "query": "What is Ghana's total revenue target for 2025?",
+    "expanded_query": "What is Ghana's total revenue target for 2025?",
+    "top_k": 5,
+    "source_filter": "pdf",
+    "num_results": 5,
+    "elapsed_s": 0.016,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0024",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.693,
+        "keyword_score": 0.6849,
+        "fused_score": 0.6906,
+        "text_preview": "IGF Retention, IGF Lodgment, Fees & User Charges, and Dividends amounted to GH18,071 million (1.5% o"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0224",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.753,
+        "keyword_score": 0.0,
+        "fused_score": 0.5271,
+        "text_preview": ",8 2 7 .5 3 ,2 9 1 .6 8 6 0 .2 - 2 1 3 ,2 1 5 .3 - - 1 1 2 ,6 4 6 .1 2 8 9 .0 6 8 5 .9 1 1 ,4 1 3 .2"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0257",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7356,
+        "keyword_score": 0.0,
+        "fused_score": 0.5149,
+        "text_preview": "5 .9 0 8 ,7 0 7 .5 0 1 4 2 ,8 2 2 .5 0 9 0 ,5 3 5 .5 1 5 2 ,2 8 6 .9 9 - 1 6 ,9 2 8 .5 8 6 ,3 7 5 .4"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0136",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7095,
+        "keyword_score": 0.0,
+        "fused_score": 0.4966,
+        "text_preview": "1 1 .0 ,4 7 6 ,1 0 8 0 .7 ,7 8 4 ,5 5 9 ,0 3 9 ,4 7 7 Resetting the Economy for the Ghana We Want 20"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0293",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6897,
+        "keyword_score": 0.0,
+        "fused_score": 0.4828,
+        "text_preview": ",5 1 0 4 8 ,1 1 1 ,5 9 7 7 5 9 ,3 3 0 1 ,7 8 6 ,0 5 2 - G r a n d T o t a l 1 2 ,7 9 6 ,3 7 0 5 ,4 8"
+      }
+    ]
+  },
+  {
+    "query": "What is Ghana's total revenue target for 2025?",
+    "expanded_query": "What is Ghana's total revenue target for 2025?",
+    "top_k": 5,
+    "source_filter": "pdf",
+    "num_results": 5,
+    "elapsed_s": 0.016,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0024",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.693,
+        "keyword_score": 0.6849,
+        "fused_score": 0.6906,
+        "text_preview": "IGF Retention, IGF Lodgment, Fees & User Charges, and Dividends amounted to GH18,071 million (1.5% o"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0224",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.753,
+        "keyword_score": 0.0,
+        "fused_score": 0.5271,
+        "text_preview": ",8 2 7 .5 3 ,2 9 1 .6 8 6 0 .2 - 2 1 3 ,2 1 5 .3 - - 1 1 2 ,6 4 6 .1 2 8 9 .0 6 8 5 .9 1 1 ,4 1 3 .2"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0257",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7356,
+        "keyword_score": 0.0,
+        "fused_score": 0.5149,
+        "text_preview": "5 .9 0 8 ,7 0 7 .5 0 1 4 2 ,8 2 2 .5 0 9 0 ,5 3 5 .5 1 5 2 ,2 8 6 .9 9 - 1 6 ,9 2 8 .5 8 6 ,3 7 5 .4"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0136",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7095,
+        "keyword_score": 0.0,
+        "fused_score": 0.4966,
+        "text_preview": "1 1 .0 ,4 7 6 ,1 0 8 0 .7 ,7 8 4 ,5 5 9 ,0 3 9 ,4 7 7 Resetting the Economy for the Ghana We Want 20"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0293",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.6897,
+        "keyword_score": 0.0,
+        "fused_score": 0.4828,
+        "text_preview": ",5 1 0 4 8 ,1 1 1 ,5 9 7 7 5 9 ,3 3 0 1 ,7 8 6 ,0 5 2 - G r a n d T o t a l 1 2 ,7 9 6 ,3 7 0 5 ,4 8"
+      }
+    ]
+  },
+  {
+    "query": "What was the theme of Ghana's 2025 budget?",
+    "expanded_query": "What was the theme of Ghana's 2025 budget?",
+    "top_k": 5,
+    "source_filter": "pdf",
+    "num_results": 5,
+    "elapsed_s": 0.02,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0224",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7337,
+        "keyword_score": 0.0,
+        "fused_score": 0.5136,
+        "text_preview": ",8 2 7 .5 3 ,2 9 1 .6 8 6 0 .2 - 2 1 3 ,2 1 5 .3 - - 1 1 2 ,6 4 6 .1 2 8 9 .0 6 8 5 .9 1 1 ,4 1 3 .2"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0000",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7273,
+        "keyword_score": 0.0,
+        "fused_score": 0.5091,
+        "text_preview": "THEME: Resetting The Economy For The Ghana We Want The Budget Statement and Economic Policy of the G"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0257",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7189,
+        "keyword_score": 0.0,
+        "fused_score": 0.5032,
+        "text_preview": "5 .9 0 8 ,7 0 7 .5 0 1 4 2 ,8 2 2 .5 0 9 0 ,5 3 5 .5 1 5 2 ,2 8 6 .9 9 - 1 6 ,9 2 8 .5 8 6 ,3 7 5 .4"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0352",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7091,
+        "keyword_score": 0.0,
+        "fused_score": 0.4964,
+        "text_preview": "Ghana We Want 2025 Budget Appendix 10C: List of Projects to be Funded from Non-Concessional Sources "
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0008",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7058,
+        "keyword_score": 0.0,
+        "fused_score": 0.4941,
+        "text_preview": "parliamentary approval for all multi-year commitments as required by law. 37. We will comply with pr"
+      }
+    ]
+  },
+  {
+    "query": "What was the theme of Ghana's 2025 budget?",
+    "expanded_query": "What was the theme of Ghana's 2025 budget?",
+    "top_k": 5,
+    "source_filter": "pdf",
+    "num_results": 5,
+    "elapsed_s": 0.014,
+    "failure": {},
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "pdf_0224",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7337,
+        "keyword_score": 0.0,
+        "fused_score": 0.5136,
+        "text_preview": ",8 2 7 .5 3 ,2 9 1 .6 8 6 0 .2 - 2 1 3 ,2 1 5 .3 - - 1 1 2 ,6 4 6 .1 2 8 9 .0 6 8 5 .9 1 1 ,4 1 3 .2"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "pdf_0000",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7273,
+        "keyword_score": 0.0,
+        "fused_score": 0.5091,
+        "text_preview": "THEME: Resetting The Economy For The Ghana We Want The Budget Statement and Economic Policy of the G"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "pdf_0257",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7189,
+        "keyword_score": 0.0,
+        "fused_score": 0.5032,
+        "text_preview": "5 .9 0 8 ,7 0 7 .5 0 1 4 2 ,8 2 2 .5 0 9 0 ,5 3 5 .5 1 5 2 ,2 8 6 .9 9 - 1 6 ,9 2 8 .5 8 6 ,3 7 5 .4"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "pdf_0352",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7091,
+        "keyword_score": 0.0,
+        "fused_score": 0.4964,
+        "text_preview": "Ghana We Want 2025 Budget Appendix 10C: List of Projects to be Funded from Non-Concessional Sources "
+      },
+      {
+        "rank": 5,
+        "chunk_id": "pdf_0008",
+        "source": "2025-Budget-Statement.pdf",
+        "vector_score": 0.7058,
+        "keyword_score": 0.0,
+        "fused_score": 0.4941,
+        "text_preview": "parliamentary approval for all multi-year commitments as required by law. 37. We will comply with pr"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+2026-04-23 18:38:27,373 [INFO] Context built: 3/3 chunks used  |  ~192 tokens
+2026-04-23 18:38:27,374 [INFO] Calling gpt-4o-mini  [v1_budget_revenue] ...
+2026-04-23 18:38:30,383 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:30,406 [INFO]   Response received  |  in=355 out=31 tokens  |  3.03s
+2026-04-23 18:38:30,407 [INFO] Calling gpt-4o-mini  [v2_budget_revenue] ...
+2026-04-23 18:38:31,535 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:31,559 [INFO]   Response received  |  in=443 out=34 tokens  |  1.15s
+2026-04-23 18:38:31,560 [INFO] Calling gpt-4o-mini  [v3_budget_revenue] ...
+2026-04-23 18:38:34,512 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:34,530 [INFO]   Response received  |  in=529 out=73 tokens  |  2.97s
+2026-04-23 18:38:34,531 [INFO] Context built: 1/1 chunks used  |  ~88 tokens
+2026-04-23 18:38:34,532 [INFO] Calling gpt-4o-mini  [v1_election_ablekuma] ...
+2026-04-23 18:38:36,116 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:36,131 [INFO]   Response received  |  in=195 out=18 tokens  |  1.60s
+2026-04-23 18:38:36,132 [INFO] Calling gpt-4o-mini  [v2_election_ablekuma] ...
+2026-04-23 18:38:37,582 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:37,599 [INFO]   Response received  |  in=283 out=19 tokens  |  1.47s
+2026-04-23 18:38:37,601 [INFO] Calling gpt-4o-mini  [v3_election_ablekuma] ...
+2026-04-23 18:38:39,854 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:39,880 [INFO]   Response received  |  in=369 out=53 tokens  |  2.28s
+2026-04-23 18:38:39,881 [WARNING] All chunks below score threshold — using top-1 regardless
+2026-04-23 18:38:39,881 [INFO] Context built: 1/1 chunks used  |  ~9 tokens
+2026-04-23 18:38:39,882 [INFO] Calling gpt-4o-mini  [v1_out_of_scope] ...
+2026-04-23 18:38:41,958 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:41,970 [INFO]   Response received  |  in=82 out=67 tokens  |  2.09s
+2026-04-23 18:38:41,971 [INFO] Calling gpt-4o-mini  [v2_out_of_scope] ...
+2026-04-23 18:38:42,693 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:42,711 [INFO]   Response received  |  in=170 out=13 tokens  |  0.74s
+2026-04-23 18:38:42,711 [INFO] Calling gpt-4o-mini  [v3_out_of_scope] ...
+2026-04-23 18:38:43,975 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:38:43,990 [INFO]   Response received  |  in=296 out=31 tokens  |  1.28s
+2026-04-23 18:38:44,027 [INFO] LLM call log saved

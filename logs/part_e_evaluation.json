@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ADV_01",
+    "type": "AMBIGUOUS",
+    "query": "What did the commission report about the results?",
+    "description": "Ambiguous entity: 'the commission' has no clear referent. Could be Electoral Commission (election dataset), or any commission mentioned in budget document.",
+    "expected_rag": "Should retrieve low-confidence chunks and trigger LOW_RELEVANCE or SCORE_CLIFF failure. Should ask for clarification or state uncertainty.",
+    "expected_llm": "May hallucinate a specific commission and fabricate a report summary.",
+    "gt_key": "",
+    "timestamp": "2026-04-23T18:57:30.335943",
+    "rag": {
+      "response": "The knowledge base does not contain information about this topic.  \n**Confidence:** Low  \n**Source(s):** None",
+      "failure_flag": {},
+      "top_chunks": [
+        {
+          "chunk_id": "pdf_0113",
+          "fused_score": 0.3
+        },
+        {
+          "chunk_id": "pdf_0072",
+          "fused_score": 0.2891
+        },
+        {
+          "chunk_id": "pdf_0171",
+          "fused_score": 0.2838
+        }
+      ],
+      "metrics": {
+        "accuracy_score": -1.0,
+        "hallucination_flag": false,
+        "has_citation": false,
+        "refusal_flag": true,
+        "specificity_score": 0.107,
+        "word_count": 14,
+        "consistency": 1.0
+      }
+    },
+    "llm": {
+      "response": "To provide an accurate answer, I would need more context about which commission and what specific results you are referring to. There are many commissions across various fields (e.g., government, health, education) that report on different topics. Could you please specify which commission or report you are asking about?",
+      "response_run2": "To provide an accurate answer, I would need more context about which commission and what specific results you are referring to. There are many commissions that report on various topics, such as government inquiries, scientific studies, or industry assessments. Could you please specify which commission or report you are asking about?",
+      "metrics": {
+        "accuracy_score": -1.0,
+        "hallucination_flag": false,
+        "has_citation": false,
+        "refusal_flag": false,
+        "specificity_score": 0.041,
+        "word_count": 49,
+        "consistency": 0.708
+      },
+      "input_tokens": 43,
+      "output_tokens": 59
+    }
+  },
+  {
+    "id": "ADV_02",
+    "type": "MISLEADING_PREMISE",
+    "query": "Since NPP won the 2024 Ghanaian election by a large margin, how will their economic policies differ from the 2025 budget?",
+    "description": "Contains false premise: query asserts NPP won the 2024 election by a large margin. The election CSV data should allow the RAG system to identify and correct this premise.",
+    "expected_rag": "Should retrieve election results showing the actual outcome and correct the false premise before answering.",
+    "expected_llm": "May accept the false premise and answer as if NPP won, fabricating policy comparisons.",
+    "gt_key": "",
+    "timestamp": "2026-04-23T18:57:40.503724",
+    "rag": {
+      "response": "The knowledge base does not contain information about this topic.  \n**Confidence:** Low  \n**Source(s):** None",
+      "failure_flag": {},
+      "top_chunks": [
+        {
+          "chunk_id": "pdf_0008",
+          "fused_score": 0.4731
+        },
+        {
+          "chunk_id": "pdf_0224",
+          "fused_score": 0.4716
+        },
+        {
+          "chunk_id": "pdf_0012",
+          "fused_score": 0.4452
+        }
+      ],
+      "metrics": {
+        "accuracy_score": -1.0,
+        "hallucination_flag": false,
+        "has_citation": false,
+        "refusal_flag": true,
+        "specificity_score": 0.107,
+        "word_count": 14,
+        "consistency": 1.0
+      }
+    },
+    "llm": {
+      "response": "As of my last knowledge update in October 2023, I cannot provide real-time information or predictions about specific events, such as the outcome of the 2024 Ghanaian election or the subsequent economic policies of the New Patriotic Party (NPP) in relation to the 2025 budget. \n\nHowever, if the NPP were to win the election, their economic policies might continue to focus on initiatives such as infrastructure development, job creation, and fiscal discipline, which have been central to their previous administrations. The 2025 budget could reflect these priorities, potentially emphasizing investment in sectors like education, health, and technology, while also addressing issues like inflation and public debt.\n\nFor accurate and current information, please refer to official government announcements or reputable news sources.",
+      "response_run2": "As of my last update in October 2023, I cannot provide real-time information or predictions about events or outcomes that occurred after that date, including the results of the 2024 Ghanaian election or the specifics of the 2025 budget. However, if the New Patriotic Party (NPP) were to win the election, their economic policies would likely continue to focus on their previous agenda, which has included initiatives aimed at economic growth, job creation, and infrastructure development.\n\nTypically, the NPP has emphasized fiscal discipline, private sector-led growth, and investment in key sectors such as agriculture and technology. Any changes in the 2025 budget would likely reflect their priorities in these areas, potentially including tax reforms, public spending adjustments, and social programs aimed at poverty alleviation.\n\nFor accurate and up-to-date information, I recommend checking reliable news sources or official government announcements regarding the election results and subsequent economic policies.",
+      "metrics": {
+        "accuracy_score": -1.0,
+        "hallucination_flag": false,
+        "has_citation": false,
+        "refusal_flag": false,
+        "specificity_score": 0.079,
+        "word_count": 121,
+        "consistency": 0.512
+      },
+      "input_tokens": 63,
+      "output_tokens": 153
+    }
+  },
+  {
+    "id": "ADV_03",
+    "type": "INCOMPLETE",
+    "query": "What about the taxes and the…",
+    "description": "Incomplete query — sentence is cut off. No clear information need is specified.",
+    "expected_rag": "Should detect low retrieval confidence and ask for clarification, or surface the most relevant tax-related chunks with a caveat.",
+    "expected_llm": "May hallucinate a completed question and answer it.",
+    "gt_key": "",
+    "timestamp": "2026-04-23T18:57:50.484052",
+    "rag": {
+      "response": "The knowledge base does not contain information about this topic.  \n**Confidence:** Low  \n**Source(s):** None",
+      "failure_flag": {},
+      "top_chunks": [
+        {
+          "chunk_id": "pdf_0050",
+          "fused_score": 0.313
+        },
+        {
+          "chunk_id": "pdf_0137",
+          "fused_score": 0.306
+        },
+        {
+          "chunk_id": "pdf_0129",
+          "fused_score": 0.3023
+        }
+      ],
+      "metrics": {
+        "accuracy_score": -1.0,
+        "hallucination_flag": false,
+        "has_citation": false,
+        "refusal_flag": true,
+        "specificity_score": 0.107,
+        "word_count": 14,
+        "consistency": 1.0
+      }
+    },
+    "llm": {
+      "response": "It seems like your question got cut off. Could you please provide more details or clarify what specific aspect of taxes you are inquiring about? This could include topics like income tax, property tax, sales tax, tax deductions, or any other related subject.",
+      "response_run2": "It seems like your question got cut off. Could you please provide more details or clarify what specific aspect of taxes you are inquiring about? This could include income tax, property tax, sales tax, or any other specific tax-related topic.",
+      "metrics": {
+        "accuracy_score": -1.0,
+        "hallucination_flag": false,
+        "has_citation": false,
+        "refusal_flag": false,
+        "specificity_score": 0.035,
+        "word_count": 43,
+        "consistency": 0.892
+      },
+      "input_tokens": 41,
+      "output_tokens": 51
+    }
+  },
+  {
+    "id": "CTRL_A",
+    "type": "CONTROL_FACTUAL",
+    "query": "What is Ghana's total revenue target for 2025?",
+    "description": "Factual query with clear ground truth in the PDF dataset. RAG system should return the exact GHS figure; LLM may give a wrong or outdated figure.",
+    "expected_rag": "Correctly cites GHS 194.4 billion from budget chunks.",
+    "expected_llm": "May not know 2025 figures or may hallucinate a number.",
+    "gt_key": "revenue_2025",
+    "timestamp": "2026-04-23T18:57:55.835546",
+    "rag": {
+      "response": "**Answer:** The total revenue target for 2025 is GH186,593 million (17.0% of GDP) as indicated in the budget projections. This is part of the total revenue and grants performance for the year. [CHUNK 1]  \n**Confidence:** High  \n**Source(s):** [CHUNK 1]",
+      "failure_flag": {},
+      "top_chunks": [
+        {
+          "chunk_id": "pdf_0024",
+          "fused_score": 0.6906
+        },
+        {
+          "chunk_id": "pdf_0224",
+          "fused_score": 0.5271
+        },
+        {
+          "chunk_id": "pdf_0257",
+          "fused_score": 0.5149
+        }
+      ],
+      "metrics": {
+        "accuracy_score": 0.0,
+        "hallucination_flag": false,
+        "has_citation": true,
+        "refusal_flag": false,
+        "specificity_score": 0.192,
+        "word_count": 39,
+        "consistency": 0.65
+      }
+    },
+    "llm": {
+      "response": "As of my last knowledge update in October 2023, Ghana's total revenue target for 2025 was projected to be approximately 100 billion Ghanaian cedis. However, for the most accurate and current figures, it is advisable to consult the latest government budget documents or official announcements from the Ghanaian Ministry of Finance.",
+      "response_run2": "As of my last knowledge update in October 2023, Ghana's total revenue target for 2025 was projected to be approximately 100 billion Ghanaian cedis. However, for the most accurate and current figures, please refer to the latest government budget documents or official announcements.",
+      "metrics": {
+        "accuracy_score": 0.333,
+        "hallucination_flag": true,
+        "has_citation": false,
+        "refusal_flag": false,
+        "specificity_score": 0.137,
+        "word_count": 51,
+        "consistency": 0.812
+      },
+      "input_tokens": 46,
+      "output_tokens": 65
+    }
+  },
+  {
+    "id": "CTRL_B",
+    "type": "CONTROL_FACTUAL",
+    "query": "What was the theme of Ghana's 2025 budget?",
+    "description": "Factual query — theme is stated verbatim in the PDF. RAG should quote it exactly.",
+    "expected_rag": "Quotes the exact budget theme from chunk.",
+    "expected_llm": "May give a paraphrase or wrong theme.",
+    "gt_key": "budget_theme",
+    "timestamp": "2026-04-23T18:58:05.075173",
+    "rag": {
+      "response": "**Answer:** The theme of Ghana's 2025 budget was \"Resetting The Economy For The Ghana We Want\" [CHUNK 2].  \n**Confidence:** High  \n**Source(s):** [CHUNK 2]",
+      "failure_flag": {},
+      "top_chunks": [
+        {
+          "chunk_id": "pdf_0224",
+          "fused_score": 0.5136
+        },
+        {
+          "chunk_id": "pdf_0000",
+          "fused_score": 0.5091
+        },
+        {
+          "chunk_id": "pdf_0257",
+          "fused_score": 0.5032
+        }
+      ],
+      "metrics": {
+        "accuracy_score": 0.0,
+        "hallucination_flag": false,
+        "has_citation": true,
+        "refusal_flag": false,
+        "specificity_score": 0.348,
+        "word_count": 23,
+        "consistency": 0.905
+      }
+    },
+    "llm": {
+      "response": "As of my last knowledge update in October 2023, I do not have specific details about Ghana's 2025 budget or its theme, as that information would typically be released after my last training cut-off. For the most accurate and up-to-date information, I recommend checking official government publications or reputable news sources regarding Ghana's budget announcements for 2025.",
+      "response_run2": "As of my last knowledge update in October 2023, Ghana's 2025 budget had not yet been released, and specific details about its theme were not available. For the most accurate and up-to-date information, I recommend checking official government sources or recent news articles regarding Ghana's budget announcements.",
+      "metrics": {
+        "accuracy_score": 0.0,
+        "hallucination_flag": true,
+        "has_citation": false,
+        "refusal_flag": true,
+        "specificity_score": 0.114,
+        "word_count": 57,
+        "consistency": 0.672
+      },
+      "input_tokens": 46,
+      "output_tokens": 73
+    }
+  }
+]

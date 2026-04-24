@@ -1,0 +1,49 @@
+2026-04-22 22:16:06,923 [INFO] ============================================================
+2026-04-22 22:16:06,924 [INFO] PART A — DATA ENGINEERING & PREPARATION
+2026-04-22 22:16:06,924 [INFO] Started: 2026-04-22T22:16:06.924139
+2026-04-22 22:16:06,924 [INFO] ============================================================
+2026-04-22 22:16:06,924 [INFO] CSV: Loading data/Ghana_Election_Result.csv
+2026-04-22 22:16:06,964 [INFO]    Raw shape: 615 rows x 8 cols
+2026-04-22 22:16:06,979 [INFO]    Normalised columns: ['year', 'old_region', 'new_region', 'code', 'candidate', 'party', 'votes', 'votes']
+2026-04-22 22:16:06,982 [INFO]    Deduplicated columns: ['year', 'old_region', 'new_region', 'code', 'candidate', 'party', 'votes', 'votes_1']
+2026-04-22 22:16:06,997 [INFO]    Removed 0 duplicate rows
+2026-04-22 22:16:07,001 [INFO]    Clean shape: 615 rows x 8 cols
+2026-04-22 22:16:07,008 [INFO]    Saved cleaned CSV -> data/Ghana_Election_Result_CLEAN.csv
+2026-04-22 22:16:07,044 [INFO]    CSV → 37 chunks  (window=20 rows, overlap=3 rows)
+2026-04-22 22:16:07,046 [INFO]    Saved 37 chunks → chunks\csv_chunks.json
+2026-04-22 22:16:07,046 [INFO] ── PDF: Extracting text from data/2025-Budget-Statement-and-Economic-Policy_v4.pdf
+2026-04-22 22:16:07,207 [INFO]    Total pages: 252
+2026-04-22 22:16:44,447 [INFO]    PDF token stream length: 159111 tokens
+2026-04-22 22:16:44,459 [INFO]    PDF → 356 chunks  (window=512 tokens, overlap=64 tokens)
+2026-04-22 22:16:44,486 [INFO]    Saved 356 chunks → chunks\pdf_chunks.json
+2026-04-22 22:16:44,486 [INFO] ── Comparative analysis across chunk configurations
+2026-04-22 22:16:44,647 [INFO]    PDF token stream length: 159111 tokens
+2026-04-22 22:16:44,660 [INFO]    PDF → 711 chunks  (window=256 tokens, overlap=32 tokens)
+2026-04-22 22:16:44,667 [INFO]    Small  (256 tok / 32 ov)          chunks= 711  avg=256  std=7  cov=1.14
+2026-04-22 22:16:44,739 [INFO]    PDF token stream length: 159111 tokens
+2026-04-22 22:16:44,751 [INFO]    PDF → 356 chunks  (window=512 tokens, overlap=64 tokens)
+2026-04-22 22:16:44,757 [INFO]    Medium (512 tok / 64 ov)          chunks= 356  avg=511  std=23  cov=1.14
+2026-04-22 22:16:44,828 [INFO]    PDF token stream length: 159111 tokens
+2026-04-22 22:16:44,840 [INFO]    PDF → 178 chunks  (window=1024 tokens, overlap=128 tokens)
+2026-04-22 22:16:44,845 [INFO]    Large  (1024 tok / 128 ov)        chunks= 178  avg=1021  std=38  cov=1.14
+2026-04-22 22:16:44,888 [INFO]    CSV → 77 chunks  (window=10 rows, overlap=2 rows)
+2026-04-22 22:16:44,925 [INFO]    CSV → 37 chunks  (window=20 rows, overlap=3 rows)
+2026-04-22 22:16:44,954 [INFO]    CSV → 18 chunks  (window=40 rows, overlap=5 rows)
+2026-04-22 22:16:44,955 [INFO] 
+── COMPARATIVE ANALYSIS RESULTS ──
+2026-04-22 22:16:44,955 [INFO] Config                              Chunks  Avg tok  Std tok  Coverage
+2026-04-22 22:16:44,955 [INFO] ---------------------------------------------------------------------------
+2026-04-22 22:16:44,955 [INFO] Small  (256 tok / 32 ov)               711    255.7      6.9  1.143
+2026-04-22 22:16:44,956 [INFO] Medium (512 tok / 64 ov)               356    510.8     23.3  1.143
+2026-04-22 22:16:44,956 [INFO] Large  (1024 tok / 128 ov)             178   1021.2     37.7  1.142
+2026-04-22 22:16:44,956 [INFO] CSV 10 rows / 2 ov                      77    305.4      N/A  N/A
+2026-04-22 22:16:44,956 [INFO] CSV 20 rows / 3 ov                      37    599.1      N/A  N/A
+2026-04-22 22:16:44,956 [INFO] CSV 40 rows / 5 ov                      18   1193.9      N/A  N/A
+2026-04-22 22:16:44,959 [INFO] 
+Analysis saved → logs/chunking_analysis.json
+2026-04-22 22:16:44,959 [INFO] 
+── SUMMARY ──
+2026-04-22 22:16:44,960 [INFO] CSV chunks : 37
+2026-04-22 22:16:44,960 [INFO] PDF chunks : 356
+2026-04-22 22:16:44,960 [INFO] Total      : 393 chunks ready for embedding
+2026-04-22 22:16:44,960 [INFO] Done: 2026-04-22T22:16:44.960299

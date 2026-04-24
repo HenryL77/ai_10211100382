@@ -1,0 +1,67 @@
+{
+  "demo_session": {
+    "session_id": "demo_session",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Who won the most constituencies in Greater Accra?",
+        "timestamp": "2026-04-22T21:06:59.597182",
+        "chunks_used": []
+      },
+      {
+        "role": "assistant",
+        "content": "**Answer:** John Dramani Mahama of the NDC won the most constituencies in Greater Accra with 1,326,489 votes, which is 50.97% of the total votes cast in that region during the 2020 elections. Nana Akufo Addo of the NPP received 1,253,179 votes, which is 48.15% [CHUNK 1].  \n**Confidence:** High  \n**Source(s):** [CHUNK 1]",
+        "timestamp": "2026-04-22T21:06:59.606312",
+        "chunks_used": [
+          "csv_0004",
+          "csv_0031",
+          "csv_0014"
+        ]
+      },
+      {
+        "role": "user",
+        "content": "What was their total vote count across the region?",
+        "timestamp": "2026-04-22T21:07:01.628160",
+        "chunks_used": []
+      },
+      {
+        "role": "assistant",
+        "content": "**Answer:** The total vote count across the Greater Accra Region in the 2020 election was 2,606,614. This is the sum of the votes for all candidates in that region. [CHUNK 1]  \n**Confidence:** High  \n**Source(s):** [CHUNK 1 | Ghana_Election_Result.csv]",
+        "timestamp": "2026-04-22T21:07:01.636678",
+        "chunks_used": [
+          "csv_0004",
+          "csv_0031",
+          "csv_0014"
+        ]
+      },
+      {
+        "role": "user",
+        "content": "How does Ghana plan to invest in the Greater Accra region in the 2025 budget?",
+        "timestamp": "2026-04-22T21:07:03.194220",
+        "chunks_used": []
+      },
+      {
+        "role": "assistant",
+        "content": "The knowledge base does not contain information about this topic.  \n**Confidence:** Low  \n**Source(s):** None",
+        "timestamp": "2026-04-22T21:07:03.201865",
+        "chunks_used": [
+          "pdf_0224",
+          "pdf_0008",
+          "pdf_0352",
+          "pdf_0257"
+        ]
+      }
+    ],
+    "summary": "",
+    "entities": {
+      "parties": [],
+      "constituencies": [
+        "Greater Accra"
+      ],
+      "topics": [
+        "budget policy"
+      ]
+    },
+    "updated_at": "2026-04-22T21:07:03.211042"
+  }
+}
