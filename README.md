@@ -1,4 +1,4 @@
-# AI RAG Chatbot — Academic City
+# Ghana Elections Chatbot — Academic City
 **Course:** CS4241 - Introduction to Artificial Intelligence - 2026
 **Author:** HENRY-LLOYD ANKORA
 **Index Number:** 10211100382
